@@ -51,7 +51,8 @@ from defenseclaw.paths import (
 SEVERITIES = ("CRITICAL", "HIGH", "MEDIUM", "LOW", "INFO")
 
 #: Names of the policies that ship with DefenseClaw.
-BUILTIN_POLICY_NAMES = ("default", "strict", "permissive")
+#: "deluxe" is the Defense-Claw-Deluxe fork's addition (policies/deluxe.yaml).
+BUILTIN_POLICY_NAMES = ("default", "strict", "permissive", "deluxe")
 
 #: Built-in guardrail rule-pack presets.
 RULE_PACK_PRESETS = ("default", "strict", "permissive")

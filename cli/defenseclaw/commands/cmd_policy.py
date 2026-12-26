@@ -40,7 +40,7 @@ RUNTIME_CHOICES = ["disable", "enable"]
 FILE_CHOICES = ["quarantine", "none"]
 INSTALL_CHOICES = ["block", "allow", "none"]
 
-BUILTIN_POLICIES = {"default", "strict", "permissive"}
+BUILTIN_POLICIES = {"default", "strict", "permissive", "deluxe"}
 
 
 def _policies_dir(app: AppContext) -> str:
@@ -225,7 +225,7 @@ def policy() -> None:
 @policy.command()
 @click.argument("name")
 @click.option("--description", "-d", default="", help="Policy description")
-@click.option("--from-preset", type=click.Choice(["default", "strict", "permissive"]),
+@click.option("--from-preset", type=click.Choice(["default", "strict", "permissive", "deluxe"]),
               help="Start from a built-in preset and customize")
 @click.option("--scan-on-install/--no-scan-on-install", "scan_on_install", default=None,
               help="Scan on install (default: true; with --from-preset, keep the preset's value)")

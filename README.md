@@ -1,3 +1,7 @@
+# Defense-Claw-Deluxe
+
+Andy Le's fork of [Cisco DefenseClaw](https://github.com/cisco-ai-defense/defenseclaw), with the upstream [Apache-2.0 licence](LICENSE) and attribution preserved. The Deluxe delta is the named fail-closed single-operator policy bundle in [DELUXE.md](DELUXE.md), landed at `d95b5992`. The recorded verification suite had 171 passing tests; the scan-evidence seam is a proposal, not an implemented or independently certified guarantee. Upstream README follows.
+
 <div align="center">
 
 <pre>
